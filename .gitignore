@@ -1,2 +1,9 @@
+# Local only
 /freebuff-sites-build/
 shots/
+node_modules/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+*.log

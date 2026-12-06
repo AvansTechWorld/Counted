@@ -1,0 +1,20 @@
+{
+  "name": "counted",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline stock-take app: count stock by folder, check items off, export or back up the result.",
+  "license": "MIT",
+  "homepage": "https://avanstechworld.github.io/Counted/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AvansTechWorld/Counted.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check assets/core.js && node --check assets/app.js && node --check sw.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

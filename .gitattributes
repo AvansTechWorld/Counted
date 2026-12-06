@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+
+# Keep the deploy artefacts out of language statistics and diffs
+docs/screenshots/*.png -diff -text
